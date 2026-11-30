@@ -2501,6 +2501,10 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.13.0/s3-storage-master-plan/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/skywalking-horizon-ui/latest/operate/infra-3d-map/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
