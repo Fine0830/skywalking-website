@@ -1332,7 +1332,7 @@ This document specifies the language’s syntax, its semantics, and the precise 
   })()
 </script>
 
-                  <div class="commit-id">Commit Id: b1590e4</div>
+                  <div class="commit-id">Commit Id: 76199fd</div>
                 
 
 
@@ -2123,7 +2123,7 @@ count             ::= integer_literal | &#34;?&#34;
 <div class="highlight"><pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#cf222e">SELECT</span><span style="color:#fff"> </span><span style="color:#cf222e">host</span><span style="color:#fff"> </span><span style="color:#cf222e">AS</span><span style="color:#fff"> </span>node<span style="color:#1f2328">,</span><span style="color:#fff"> </span>time<span style="color:#fff"> </span><span style="color:#cf222e">AS</span><span style="color:#fff"> </span>observed_at<span style="color:#fff">
 </span></span></span><span style="display:flex;"><span><span style="color:#cf222e">FROM</span><span style="color:#fff"> </span>metrics<span style="color:#1f2328">.</span>service_cpm<span style="color:#fff">
 </span></span></span><span style="display:flex;"><span><span style="color:#cf222e">WHERE</span><span style="color:#fff"> </span><span style="color:#1f2328">(</span>time<span style="color:#fff"> </span><span style="color:#0550ae">=</span><span style="color:#fff"> </span><span style="color:#0a3069">&#39;2026-01-01T00:00:00Z&#39;</span><span style="color:#fff"> </span><span style="color:#cf222e">OR</span><span style="color:#fff"> </span>time<span style="color:#fff"> </span><span style="color:#0550ae">=</span><span style="color:#fff"> </span><span style="color:#0a3069">&#39;2026-01-01T00:10:00Z&#39;</span><span style="color:#1f2328">)</span><span style="color:#fff">
-</span></span></span><span style="display:flex;"><span><span style="color:#fff">  </span><span style="color:#cf222e">AND</span><span style="color:#fff"> </span>host<span style="color:#fff"> </span><span style="color:#0550ae">=</span><span style="color:#fff"> </span><span style="color:#0a3069">&#39;frontend&#39;</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff">  </span><span style="color:#cf222e">AND</span><span style="color:#fff"> </span><span style="color:#cf222e">host</span><span style="color:#fff"> </span><span style="color:#0550ae">=</span><span style="color:#fff"> </span><span style="color:#0a3069">&#39;frontend&#39;</span><span style="color:#fff">
 </span></span></span><span style="display:flex;"><span><span style="color:#cf222e">LIMIT</span><span style="color:#fff"> </span><span style="color:#0550ae">2</span><span style="color:#fff"> </span><span style="color:#cf222e">OFFSET</span><span style="color:#fff"> </span><span style="color:#0550ae">1</span><span style="color:#fff">
 </span></span></span></code></pre></div><h4 id="pagination-and-current-limits">Pagination and current limits</h4>
 <p>A raw query uses the extended behavior when it uses source shorthand, an <code>AS</code> alias, the built-in time projection, a SELECT expression, or a time/field expression in <code>WHERE</code>:</p>
