@@ -17737,6 +17737,10 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.13.0/streaming-api/trace-benchmark/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/main/next/en/banyandb/tail-sampling/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
