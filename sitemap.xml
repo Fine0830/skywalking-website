@@ -6696,7 +6696,15 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.12.0/part-quarantine/api-and-signals/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/skywalking-banyandb/next/design/0.12.0/stream-measure-block-copy/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.12.0/part-quarantine/readme/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -8664,6 +8672,10 @@
     <priority>0.5</priority>
   </url><url>
     <loc>/docs/main/v9.5.0/en/guides/storage-extention/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.12.0/part-quarantine/failure-handling/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -12571,6 +12583,10 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.12.0/part-quarantine/eviction/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/main/latest/en/setup/backend/log-otlp/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14111,6 +14127,10 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/skywalking-banyandb/next/interacting/bydbctl/query/bydbql/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/skywalking-satellite/latest/en/setup/plugins/queue_memory-queue/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14256,6 +14276,10 @@
     <priority>0.5</priority>
   </url><url>
     <loc>/docs/skywalking-horizon-ui/v0.6.0/access-control/rbac/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.13.0/rca/readme/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -16532,6 +16556,10 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.12.0/part-quarantine/startup-and-repair/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/main/next/en/setup/backend/admin-api/status/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -17004,6 +17032,10 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/main/next/en/swip/swip-18/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/skywalking-banyandb/latest/operation/system/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -17242,6 +17274,10 @@
     <priority>0.5</priority>
   </url><url>
     <loc>/docs/main/v9.7.0/en/setup/backend/backend-telemetry/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.12.0/part-quarantine/test-plan/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
