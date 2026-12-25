@@ -4385,6 +4385,10 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.13.0/streaming-api/trace-span-benchmark/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/main/next/en/setup/backend/backend-envoy-ai-gateway-monitoring/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -5447,6 +5451,10 @@
     <priority>0.5</priority>
   </url><url>
     <loc>/docs/main/v10.4.0/en/guides/benchmark/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.13.0/streaming-api/berserk-span-streaming-research/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -11335,11 +11343,19 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.13.0/measure-ql-functions/readme/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/skywalking-banyandb/next/design/0.12.0/measure-ql-gaps/readme/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>/docs/skywalking-banyandb/next/design/0.12.0/measure-scan-path-v2/readme/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.13.0/streaming-api/measure-benchmark/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -16396,6 +16412,10 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.13.0/streaming-api/trace-span-streaming/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/skywalking-java/latest/en/setup/service-agent/java-agent/agent-optional-plugins/spring-annotation-plugin/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -18090,6 +18110,10 @@
     <priority>0.5</priority>
   </url><url>
     <loc>/docs/main/next/en/setup/backend/admin-api/ui-management/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.13.0/streaming-api/benchmarks/measure-2026-12-24/report/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
