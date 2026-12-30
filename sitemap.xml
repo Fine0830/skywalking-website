@@ -4421,6 +4421,10 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/main/next/en/guides/claude-code-skills/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/skywalking-horizon-ui/next/operate/ai-assistant/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -5844,10 +5848,6 @@
     <priority>0.5</priority>
   </url><url>
     <loc>/docs/main/latest/en/guides/claude-code-skills/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>/docs/main/next/en/guides/claude-code-skills/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -8463,6 +8463,10 @@
     <priority>0.5</priority>
   </url><url>
     <loc>/docs/main/v10.4.0/en/setup/backend/backend-envoy-ai-gateway-monitoring/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>/docs/main/next/en/setup/backend/backend-envoy-gateway-monitoring/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -17085,6 +17089,10 @@
     <priority>0.5</priority>
   </url><url>
     <loc>/docs/main/next/en/swip/swip-18/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>/docs/main/next/en/swip/swip-19/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
