@@ -2581,6 +2581,14 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/skywalking-horizon-ui/next/dashboards/envoy_gateway/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>/docs/skywalking-horizon-ui/next/dashboards/envoy_gateway_cp/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/skywalking-horizon-ui/next/dashboards/flink/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -6208,6 +6216,10 @@
     <priority>0.5</priority>
   </url><url>
     <loc>/docs/skywalking-banyandb/v0.10.2/operation/troubleshooting/common-issues/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>/docs/skywalking-banyandb/next/interacting/bydbctl/schema/diff/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -14991,7 +15003,15 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.13.0/schema-diff/research/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>/docs/skywalking-banyandb/next/interacting/schema-consistency/overview/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>/docs/skywalking-banyandb/next/design/0.13.0/schema-diff/readme/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
